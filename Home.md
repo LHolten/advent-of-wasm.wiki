@@ -7,6 +7,8 @@ Sandboxed execution is essential to check correctness on the server and to rank 
 Note that if you want to seriously compete, your choice of language matters a lot.
 At the moment, the only viable languages seems to be webassembly text format (wat).
 
+Try it here: https://wasm.lucasholten.com/problem
+
 # Useful tools
 - https://wasdk.github.io/wasmcodeexplorer/ is a very nice wasm file viewer. It allows you to quickly see which parts of the file are using your precious bytes.
 - https://pengowray.github.io/wasm-ops/ is an overview of all the instructions available in webassembly. It is useful to discover new instructions and documents their behaviour.
