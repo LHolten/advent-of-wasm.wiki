@@ -16,6 +16,8 @@ At the moment, the only viable languages seems to be webassembly text format (wa
 An ascii decimal number is written into linear memory `memory` at location `string_base`.
 Your function `solve` is called with the number of characters that the number is long.
 You need to decode the number that was encoded in the string.
+The output of your function should be a 64 bit unsigned number.
+You can assume that the input will always fit in a 64 bit unsigned number.
 
 You need exports
 - `string_base`: i32 
